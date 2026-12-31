@@ -1,12 +1,12 @@
 # Deep One 安卓独立客户端
 
-**1.1.4 公开测试 · 正式授权暂未开放**
+**更新通道准备中 · 正式授权暂未开放**
 
 本次测试用于验证安卓安装包和剧情文本更新。新安装的客户端暂时无法用玩家 Key 激活，请保留已激活的旧版应用及其数据。测试不迁移旧安卓名额，也不影响 Windows 版。
 
 ## 安装与更新
 
-1. 在 [测试版下载页](https://github.com/yuri5577/deepone-android-updates/releases/tag/android-10104) 获取 `client-10104.apk`。包名为 `cn.dohall.player`，版本码为 `10104`。
+1. 测试包会在 [Releases](https://github.com/yuri5577/deepone-android-updates/releases) 提供。包名为 `cn.dohall.player`。
 2. 客户端会读取签名更新清单。安装新版 APK 时，请在安卓系统安装界面确认。
 3. 正式授权开放后，首次安装剧情文本和索引约需 55 MiB。客户端会校验下载内容，支持断点续传。请勿将玩家 Key 或设备信息提交到 GitHub。
 
@@ -16,7 +16,6 @@
 
 | 文件 | SHA-256 |
 | --- | --- |
-| `client-10104.apk` | `b70895bb3e66ba574d95f640d18f0b168d44d807878763f6934648a197b2654d` |
 | `text-1.doh` | `143cf0ead698400c8fbd60f197431b1cd30642f221978797872f9afaf6a5150f` |
 
 ## 致谢
